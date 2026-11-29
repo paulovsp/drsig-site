@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Dr.Sig no computador</title>
+<meta name="description" content="Use o Dr.Sig no computador, com a mesma conta do celular. Instale em dois cliques pelo Chrome ou pelo Edge, no Windows ou no Mac." />
+<meta property="og:title" content="Dr.Sig no computador" />
+<meta property="og:description" content="A mesma conta do celular, numa tela grande. Instale pelo Chrome ou pelo Edge." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://drsig.com.br/computador.html" />
+<meta name="theme-color" content="#497363" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23497363'/><text y='70' x='50' text-anchor='middle' font-size='52' font-style='italic' font-weight='600' font-family='Georgia,serif' fill='white'>S</text></svg>" />
+<style>
+/* Mesmas cores do index.html (espelho de src/theme/index.js do app). */
+:root {
+--salvia: #497363; --salvia-funda: #3A5C4F; --salvia-base: #6B9E8A; --salvia-suave: #A8CBBA; --salvia-veu: #E4EFE9;
+--tinta: #302C28; --corpo: #4E4941; --suave: #756E66; --fundo: #F7F5F0; --alto: #FDFCFA; --linha: #EAE5DC;
+--sombra: 0 6px 18px rgba(78, 73, 65, 0.07);
+}
+* { box-sizing: border-box; }
+body {
+font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+margin: 0; color: var(--corpo); background: var(--fundo); line-height: 1.65; -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+header { border-bottom: 1px solid var(--linha); background: rgba(247,245,240,.9); }
+.barra { display: flex; align-items: center; justify-content: space-between; height: 66px; }
+.marca { font-size: 24px; font-weight: 600; font-style: italic; letter-spacing: -0.5px; color: var(--salvia-funda); text-decoration: none; }
+.voltar { color: var(--corpo); text-decoration: none; font-size: 14.5px; }
+.voltar:hover { color: var(--salvia); }
+h1 { font-size: clamp(30px, 4.6vw, 44px); line-height: 1.15; color: var(--tinta); letter-spacing: -1px; margin: 64px 0 16px; font-weight: 700; }
+.sub { font-size: 18px; max-width: 58ch; margin: 0 0 30px; }
+.btn {
+display: inline-block; background: var(--salvia); color: #fff; text-decoration: none;
+padding: 13px 26px; border-radius: 10px; font-weight: 600; font-size: 15px;
+}
+.btn:hover { background: var(--salvia-funda); }
+.nota { font-size: 13.5px; color: var(--suave); margin-top: 14px; }
+h2 { font-size: 24px; color: var(--tinta); letter-spacing: -.4px; margin: 64px 0 18px; }
+ol.passos { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; counter-reset: passo; }
+ol.passos li {
+counter-increment: passo; background: var(--alto); border: 1px solid var(--linha); border-radius: 14px;
+padding: 18px 20px 18px 64px; position: relative; box-shadow: var(--sombra);
+}
+ol.passos li::before {
+content: counter(passo); position: absolute; left: 20px; top: 16px; width: 30px; height: 30px; border-radius: 50%;
+background: var(--salvia-veu); color: var(--salvia-funda); font-weight: 700; display: grid; place-items: center; font-size: 14px;
+}
+ol.passos b { color: var(--tinta); }
+.grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.cartao { background: var(--alto); border: 1px solid var(--linha); border-radius: 14px; padding: 18px 20px; }
+.cartao h3 { margin: 0 0 6px; font-size: 16px; color: var(--tinta); }
+.cartao p { margin: 0; font-size: 14.5px; }
+footer { margin-top: 80px; padding: 28px 0 40px; border-top: 1px solid var(--linha); font-size: 13.5px; color: var(--suave); }
+footer a { color: var(--suave); }
+</style>
+</head>
+<body>
+<header>
+<div class="wrap barra">
+<a class="marca" href="index.html">Dr.Sig</a>
+<a class="voltar" href="index.html">← Voltar ao site</a>
+</div>
+</header>
+
+<main class="wrap">
+<h1>O Dr.Sig também no computador.</h1>
+<p class="sub">A mesma conta e os mesmos dados do celular, numa tela grande: menu sempre à mão, a ficha do cliente ao lado da lista e a semana inteira da agenda de uma vez.</p>
+<a class="btn" href="https://app.drsig.com.br/computador/">Abrir o Dr.Sig no computador</a>
+<p class="nota">Funciona no Windows e no Mac, pelo Chrome ou pelo Edge. Entre com o mesmo e-mail e senha do app.</p>
+
+<h2>Como instalar, em dois cliques</h2>
+<ol class="passos">
+<li>Abra o Dr.Sig pelo botão acima, no <b>Google Chrome</b> ou no <b>Microsoft Edge</b>.</li>
+<li>No menu da esquerda, clique em <b>Instalar no computador</b>. Se o botão não aparecer, clique no ícone de instalar no fim da barra de endereço (um computador com uma seta) ou, no menu do navegador (⋮ ou …), em <b>Instalar Dr.Sig</b>.</li>
+<li>Pronto: o Dr.Sig ganha um ícone na área de trabalho e no menu Iniciar (ou no Launchpad, no Mac) e abre numa janela própria, como qualquer programa.</li>
+</ol>
+
+<h2>Bom saber</h2>
+<div class="grade">
+<div class="cartao">
+<h3>Atualiza sozinho</h3>
+<p>Não há nada para baixar de novo: cada melhoria chega na próxima vez que você abrir.</p>
+</div>
+<div class="cartao">
+<h3>Mesma conta, mesmo plano</h3>
+<p>O que você anota no computador aparece no celular, e o contrário também. Não há cobrança à parte.</p>
+</div>
+<div class="cartao">
+<h3>Sessão protegida</h3>
+<p>Ao fechar a janela ou recarregar a página, o Dr.Sig pede o login de novo. Nada fica aberto no computador.</p>
+</div>
+<div class="cartao">
+<h3>Para desinstalar</h3>
+<p>Abra o Dr.Sig instalado, clique nos três pontinhos no alto da janela e escolha <b>Desinstalar</b>.</p>
+</div>
+</div>
+</main>
+
+<footer>
+<div class="wrap">
+Dr.Sig · <a href="https://app.drsig.com.br/privacidade.html">Privacidade</a> · <a href="https://app.drsig.com.br/termos.html">Termos de Uso</a> · <a href="mailto:drsig@drsig.com.br">Contato</a>
+</div>
+</footer>
+</body>
+</html>

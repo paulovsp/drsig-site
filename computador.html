@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Dr.Sig no computador</title>
-<meta name="description" content="Use o Dr.Sig no computador, com a mesma conta do celular. Instale em dois cliques pelo Chrome ou pelo Edge, no Windows ou no Mac." />
+<meta name="description" content="Use o Dr.Sig no computador, com a mesma conta do celular. No Windows, baixe grátis na Microsoft Store; no Mac, instale pelo Chrome ou pelo Edge." />
 <meta property="og:title" content="Dr.Sig no computador" />
 <meta property="og:description" content="A mesma conta do celular, numa tela grande. Instale pelo Chrome ou pelo Edge." />
 <meta property="og:type" content="website" />
@@ -36,6 +36,9 @@ display: inline-block; background: var(--salvia); color: #fff; text-decoration: 
 padding: 13px 26px; border-radius: 10px; font-weight: 600; font-size: 15px;
 }
 .btn:hover { background: var(--salvia-funda); }
+.botoes { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn.claro { background: var(--alto); color: var(--salvia-funda); border: 1px solid var(--salvia-suave); }
+.btn.claro:hover { background: var(--salvia-veu); }
 .nota { font-size: 13.5px; color: var(--suave); margin-top: 14px; }
 h2 { font-size: 24px; color: var(--tinta); letter-spacing: -.4px; margin: 64px 0 18px; }
 ol.passos { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; counter-reset: passo; }
@@ -67,12 +70,22 @@ footer a { color: var(--suave); }
 <main class="wrap">
 <h1>O Dr.Sig também no computador.</h1>
 <p class="sub">A mesma conta e os mesmos dados do celular, numa tela grande: menu sempre à mão, a ficha do cliente ao lado da lista e a semana inteira da agenda de uma vez.</p>
-<a class="btn" href="https://app.drsig.com.br/computador/">Abrir o Dr.Sig no computador</a>
-<p class="nota">Funciona no Windows e no Mac, pelo Chrome ou pelo Edge. Entre com o mesmo e-mail e senha do app.</p>
+<div class="botoes">
+<a class="btn" href="https://apps.microsoft.com/detail/9NH884TFGRW6?hl=pt-BR&amp;gl=BR">Baixar na Microsoft Store</a>
+<a class="btn claro" href="https://app.drsig.com.br/computador/">Abrir no navegador</a>
+</div>
+<p class="nota">Grátis para quem tem conta do Dr.Sig. Entre com o mesmo e-mail e senha do app.</p>
 
-<h2>Como instalar, em dois cliques</h2>
+<h2>No Windows: pela Microsoft Store</h2>
 <ol class="passos">
-<li>Abra o Dr.Sig pelo botão acima, no <b>Google Chrome</b> ou no <b>Microsoft Edge</b>.</li>
+<li>Clique em <b>Baixar na Microsoft Store</b>, acima. A loja do Windows abre na página do Dr.Sig.</li>
+<li>Clique em <b>Obter</b> (ou <b>Instalar</b>). Em poucos segundos o Dr.Sig aparece no menu Iniciar.</li>
+<li>Abra o Dr.Sig e entre com o mesmo e-mail e senha do celular.</li>
+</ol>
+
+<h2>No Mac (ou sem a loja): pelo navegador</h2>
+<ol class="passos">
+<li>Clique em <b>Abrir no navegador</b>, acima, no <b>Google Chrome</b> ou no <b>Microsoft Edge</b>.</li>
 <li>No menu da esquerda, clique em <b>Instalar no computador</b>. Se o botão não aparecer, clique no ícone de instalar no fim da barra de endereço (um computador com uma seta) ou, no menu do navegador (⋮ ou …), em <b>Instalar Dr.Sig</b>.</li>
 <li>Pronto: o Dr.Sig ganha um ícone na área de trabalho e no menu Iniciar (ou no Launchpad, no Mac) e abre numa janela própria, como qualquer programa.</li>
 </ol>
@@ -81,7 +94,7 @@ footer a { color: var(--suave); }
 <div class="grade">
 <div class="cartao">
 <h3>Atualiza sozinho</h3>
-<p>Não há nada para baixar de novo: cada melhoria chega na próxima vez que você abrir.</p>
+<p>Não há nada para baixar de novo: cada melhoria chega sozinha, pela loja ou na próxima vez que você abrir.</p>
 </div>
 <div class="cartao">
 <h3>Mesma conta, mesmo plano</h3>
@@ -93,7 +106,7 @@ footer a { color: var(--suave); }
 </div>
 <div class="cartao">
 <h3>Para desinstalar</h3>
-<p>Abra o Dr.Sig instalado, clique nos três pontinhos no alto da janela e escolha <b>Desinstalar</b>.</p>
+<p>Instalou pela Microsoft Store? Clique com o botão direito no Dr.Sig, no menu Iniciar, e escolha <b>Desinstalar</b>. Pelo navegador: abra o Dr.Sig, clique nos três pontinhos no alto da janela e escolha <b>Desinstalar</b>.</p>
 </div>
 </div>
 </main>
